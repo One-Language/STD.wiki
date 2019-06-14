@@ -3,9 +3,7 @@
 
 ### Inline Tags 
 
-Supports single value: title , description , keyword , author
-
-[MORE]
+Supports single value: title , description , keyword , author [MORE]
 
 <br>
 <br>
